@@ -1,0 +1,7 @@
+darkMojangStudiosBackground:true
+guiScale:3
+maxFps:260
+narrator:0
+
+soundCategory_master:0.5
+soundCategory_music:0.1
