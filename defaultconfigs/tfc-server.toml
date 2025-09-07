@@ -1,0 +1,9 @@
+[mechanics]
+    [mechanics.player]
+        naturalRegenerationModifier = 0.0
+    
+    [mechanics.vanillaChanges]
+        enableVanillaSkeletonHorseSpawning = true
+        enableVanillaMobsSpawningWithEnchantments = true
+        enableVanillaGolems = true
+        enableVanillaMonstersOnSurface = true
