@@ -1,0 +1,10 @@
+{
+  "general": {
+    "disableCactusDamage": false
+  },
+  "pickup": {
+    "customPickup": true,
+    "pickupWhenSneaking": true,
+    "pickupNormally": false
+  }
+}

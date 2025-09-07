@@ -4,9 +4,79 @@
         "1.20.1"
     ],
     "loaders": {
-        "neoforge": "47.1.106"
+        "forge": "47.4.8"
     },
     "projects": [
+        {
+            "pakku_id": "wSRkZAMsONCdVvAT",
+            "pakku_links": [
+                "t7zU7jnRnZJzlanM"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "ambientsounds",
+                "modrinth": "ambientsounds"
+            },
+            "name": {
+                "curseforge": "AmbientSounds 6",
+                "modrinth": "AmbientSounds"
+            },
+            "id": {
+                "curseforge": "254284",
+                "modrinth": "fM515JnW"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "AmbientSounds_FORGE_v6.1.11_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6570/130/AmbientSounds_FORGE_v6.1.11_mc1.20.1.jar",
+                    "id": "6570130",
+                    "parent_id": "254284",
+                    "hashes": {
+                        "sha1": "af412170c07febfb5c611b7237d806230dc83584",
+                        "md5": "78270b771d833d9f2936a2bd95a7ec21"
+                    },
+                    "required_dependencies": [
+                        "257814"
+                    ],
+                    "size": 51722248,
+                    "date_published": "2025-05-26T09:57:49.020Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "AmbientSounds_FORGE_v6.1.11_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/fM515JnW/versions/lDrRWaFm/AmbientSounds_FORGE_v6.1.11_mc1.20.1.jar",
+                    "id": "lDrRWaFm",
+                    "parent_id": "fM515JnW",
+                    "hashes": {
+                        "sha512": "0754b6afd97f0b3d2a991303e9f1d70512dabe5f490a6b86de99602f4d787da17222c3aa6ffff74633e4b40472e1ccaab5b5a1d7a967c788b89334749d475ad9",
+                        "sha1": "af412170c07febfb5c611b7237d806230dc83584"
+                    },
+                    "required_dependencies": [
+                        "OsZiaDHq"
+                    ],
+                    "size": 51722248,
+                    "date_published": "2025-05-26T09:58:10.235049Z"
+                }
+            ]
+        },
         {
             "pakku_id": "y2rLUYMKAuGkXUNx",
             "type": "MOD",
@@ -331,6 +401,333 @@
             ]
         },
         {
+            "pakku_id": "t7zU7jnRnZJzlanM",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "creativecore",
+                "modrinth": "creativecore"
+            },
+            "name": {
+                "curseforge": "CreativeCore",
+                "modrinth": "CreativeCore"
+            },
+            "id": {
+                "curseforge": "257814",
+                "modrinth": "OsZiaDHq"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6383/884/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+                    "id": "6383884",
+                    "parent_id": "257814",
+                    "hashes": {
+                        "sha1": "d49e8c29748677d0a530432f1c1bda4e9865da00",
+                        "md5": "7aabe100af362d0df92d8ea1dbc2667b"
+                    },
+                    "required_dependencies": [],
+                    "size": 1158417,
+                    "date_published": "2025-04-04T12:49:16.510Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/IbFWHI5h/CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+                    "id": "IbFWHI5h",
+                    "parent_id": "OsZiaDHq",
+                    "hashes": {
+                        "sha512": "7f7c684a35020a0327e31f5521a363d1c29312a22839c69c5dbdf51d77428298dbd0ca685166c06d8426010448e777e087e141fef6b5093fd67cb73c4bd51f8a",
+                        "sha1": "d49e8c29748677d0a530432f1c1bda4e9865da00"
+                    },
+                    "required_dependencies": [],
+                    "size": 1158417,
+                    "date_published": "2025-04-04T12:49:13.885436Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "yixe8B4A7kFiW45k",
+            "pakku_links": [
+                "8ZYmKuMpsDq2eZoZ"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "dynamicsurroundingsfabric",
+                "curseforge": "dynamic-surroundings-fabric-edition"
+            },
+            "name": {
+                "modrinth": "Dynamic Surroundings",
+                "curseforge": "Dynamic Surroundings: Fabric Edition"
+            },
+            "id": {
+                "modrinth": "H7fshfpD",
+                "curseforge": "535715"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "DynamicSurroundings-Fabric-1.20.1-0.3.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/H7fshfpD/versions/SQuUb0Fo/DynamicSurroundings-Fabric-1.20.1-0.3.3.jar",
+                    "id": "SQuUb0Fo",
+                    "parent_id": "H7fshfpD",
+                    "hashes": {
+                        "sha512": "5fd852db0e4cd5405e44588923c648dbf7fa2f25f010f073177df0b775e5a62947df3bf14f0281edcef25b47d9f635fceca1650a86b72965624135b00e49c890",
+                        "sha1": "71d6ba63d3f767da2dee09e5be38314decff9379"
+                    },
+                    "required_dependencies": [],
+                    "size": 14370046,
+                    "date_published": "2024-02-17T17:10:36.168003Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "DynamicSurroundings-Fabric-1.20.1-0.3.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "fabric"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5115/280/DynamicSurroundings-Fabric-1.20.1-0.3.3.jar",
+                    "id": "5115280",
+                    "parent_id": "535715",
+                    "hashes": {
+                        "sha1": "71d6ba63d3f767da2dee09e5be38314decff9379",
+                        "md5": "f539ae1290ca879e5909cdca00469202"
+                    },
+                    "required_dependencies": [
+                        "306612"
+                    ],
+                    "size": 14370046,
+                    "date_published": "2024-02-17T17:08:24.067Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "mCI7xmJ9L6lVckym",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "dynamictrees",
+                "modrinth": "dynamictrees"
+            },
+            "name": {
+                "curseforge": "Dynamic Trees",
+                "modrinth": "Dynamic Trees"
+            },
+            "id": {
+                "curseforge": "252818",
+                "modrinth": "vdjF5PL5"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "DynamicTrees-1.20.1-1.4.5.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6655/713/DynamicTrees-1.20.1-1.4.5.jar",
+                    "id": "6655713",
+                    "parent_id": "252818",
+                    "hashes": {
+                        "sha1": "dc4745637e2cc249b166e1c4d882ba8f9961a285",
+                        "md5": "ca1c133b6fafb0a278e9422d3fd65807"
+                    },
+                    "required_dependencies": [],
+                    "size": 3739337,
+                    "date_published": "2025-06-15T21:12:17.057Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "DynamicTrees-1.20.1-1.4.5.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/vdjF5PL5/versions/JmNKkurv/DynamicTrees-1.20.1-1.4.5.jar",
+                    "id": "JmNKkurv",
+                    "parent_id": "vdjF5PL5",
+                    "hashes": {
+                        "sha512": "ce0559a4c18a6f2d1fbbcbb19ce3516fb46474257a26d87c762c557dc4ba70c5514db71d9d583865f335bef906d85606310491e6f516dcfa13e938d723d6aa5a",
+                        "sha1": "dc4745637e2cc249b166e1c4d882ba8f9961a285"
+                    },
+                    "required_dependencies": [],
+                    "size": 3739337,
+                    "date_published": "2025-06-15T21:12:15.646645Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "w2hWysNtHcOBUxj9",
+            "pakku_links": [
+                "mCI7xmJ9L6lVckym"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "dynamictreesplus",
+                "modrinth": "dynamictreesplus"
+            },
+            "name": {
+                "curseforge": "Dynamic Trees +",
+                "modrinth": "Dynamic Trees +"
+            },
+            "id": {
+                "curseforge": "478155",
+                "modrinth": "qaO9Dqpu"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "DynamicTreesPlus-1.20.1-1.2.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6656/139/DynamicTreesPlus-1.20.1-1.2.1.jar",
+                    "id": "6656139",
+                    "parent_id": "478155",
+                    "hashes": {
+                        "sha1": "33c3e2d151b9a18482db416b622abe6b68b8974a",
+                        "md5": "9c015e1f496193e4c27921105855a610"
+                    },
+                    "required_dependencies": [
+                        "252818"
+                    ],
+                    "size": 534108,
+                    "date_published": "2025-06-16T00:34:01.707Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "DynamicTreesPlus-1.20.1-1.2.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/qaO9Dqpu/versions/KXHtN7Rf/DynamicTreesPlus-1.20.1-1.2.1.jar",
+                    "id": "KXHtN7Rf",
+                    "parent_id": "qaO9Dqpu",
+                    "hashes": {
+                        "sha512": "f12420479ad4232c494ad17ee02faf59743d2200939630188685a699c715eed9d409ed0abcd8d0113c859a2a07b3e7d52d5e7a518c51702bd69376adda6d0a84",
+                        "sha1": "298fe08ad681c286c00bb30561060c3eb89f0935"
+                    },
+                    "required_dependencies": [
+                        "vdjF5PL5"
+                    ],
+                    "size": 534109,
+                    "date_published": "2025-06-16T00:34:21.607230Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "0QKsPHNNcOvahQIj",
+            "pakku_links": [
+                "mCI7xmJ9L6lVckym",
+                "yQc0F0m9HT4emYdX"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "dynamictreestfc",
+                "modrinth": "dynamictreestfc"
+            },
+            "name": {
+                "curseforge": "Dynamic Trees TFC",
+                "modrinth": "Dynamic Trees - TFC"
+            },
+            "id": {
+                "curseforge": "362368",
+                "modrinth": "8u5EZQJb"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "DynamicTreesTFC-1.20.1-2.0.2.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6681/697/DynamicTreesTFC-1.20.1-2.0.2.jar",
+                    "id": "6681697",
+                    "parent_id": "362368",
+                    "hashes": {
+                        "sha1": "59c337f8a9cfdbb86b307ab677e9c2067dfb4112",
+                        "md5": "68440d3759f13c56b05c050e1306012a"
+                    },
+                    "required_dependencies": [
+                        "252818",
+                        "302973"
+                    ],
+                    "size": 419824,
+                    "date_published": "2025-06-22T06:35:59.340Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "DynamicTreesTFC-1.20.1-2.0.2.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/8u5EZQJb/versions/w4NtkPUN/DynamicTreesTFC-1.20.1-2.0.2.jar",
+                    "id": "w4NtkPUN",
+                    "parent_id": "8u5EZQJb",
+                    "hashes": {
+                        "sha512": "8c36138e84c751d9f3b5ba34cff6476c87b8341c81b91b7da9f38416302ef1d70e1a3c37953e4a21d7c8a91374c2cefbf9bd7d85830606ed9bbfcfab5727cc88",
+                        "sha1": "59c337f8a9cfdbb86b307ab677e9c2067dfb4112"
+                    },
+                    "required_dependencies": [],
+                    "size": 419824,
+                    "date_published": "2025-08-27T05:54:37.987141Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "ZoEj7UnLYBMzboZH",
             "type": "MOD",
             "side": "BOTH",
@@ -527,6 +924,76 @@
             ]
         },
         {
+            "pakku_id": "6jWj2Ko5UOg2cuxM",
+            "pakku_links": [
+                "t7zU7jnRnZJzlanM"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "enhancedvisuals",
+                "modrinth": "enhancedvisuals"
+            },
+            "name": {
+                "curseforge": "EnhancedVisuals",
+                "modrinth": "EnhancedVisuals"
+            },
+            "id": {
+                "curseforge": "255389",
+                "modrinth": "KjL0jE2w"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6192/498/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar",
+                    "id": "6192498",
+                    "parent_id": "255389",
+                    "hashes": {
+                        "sha1": "780caf39421ccfc495d14cb287856ced97c32985",
+                        "md5": "8df8c9043267068df9f4e52de0116c93"
+                    },
+                    "required_dependencies": [
+                        "257814"
+                    ],
+                    "size": 4726286,
+                    "date_published": "2025-02-14T13:11:44.420Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/m3cjYtkA/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar",
+                    "id": "m3cjYtkA",
+                    "parent_id": "KjL0jE2w",
+                    "hashes": {
+                        "sha512": "d3e6fca63651f262b07a75053453beb8ccf963f096a8aaffef13cc16a27666e3b31bb4eab36282c27b3c7586b030cb53f74b7534f756c26d5f2b9b745cc39941",
+                        "sha1": "780caf39421ccfc495d14cb287856ced97c32985"
+                    },
+                    "required_dependencies": [
+                        "OsZiaDHq"
+                    ],
+                    "size": 4726286,
+                    "date_published": "2025-02-14T13:11:40.681177Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "m7QwwSjGtnHHksyY",
             "type": "MOD",
             "side": "CLIENT",
@@ -585,6 +1052,67 @@
                     "required_dependencies": [],
                     "size": 478568,
                     "date_published": "2025-07-17T19:31:26.885140Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "gA8Vuaazsew4Xt5O",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "fbp-renewed",
+                "modrinth": "fbp-renewed"
+            },
+            "name": {
+                "curseforge": "Fancy Block Particles - Renewed",
+                "modrinth": "Fancy Block Particles - Renewed"
+            },
+            "id": {
+                "curseforge": "937011",
+                "modrinth": "S2guHrs2"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "FancyBlockParticles-1.20.1-forge-20.1.4.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6292/442/FancyBlockParticles-1.20.1-forge-20.1.4.1.jar",
+                    "id": "6292442",
+                    "parent_id": "937011",
+                    "hashes": {
+                        "sha1": "3ef79a66de1c92220be6c76eefbf9a3d6e2bcc6c",
+                        "md5": "b1e1b672605bdc01977dbe7f64232929"
+                    },
+                    "required_dependencies": [],
+                    "size": 480349,
+                    "date_published": "2025-03-11T15:33:56.483Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "FancyBlockParticles-1.20.1-forge-20.1.4.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/S2guHrs2/versions/ppBBI6Ob/FancyBlockParticles-1.20.1-forge-20.1.4.1.jar",
+                    "id": "ppBBI6Ob",
+                    "parent_id": "S2guHrs2",
+                    "hashes": {
+                        "sha512": "01d88b7c04a7eaac867392ef6a60d99cf55fcd898670715d34701f0d51e619e9f0182d86e4142072bb273d27581bdfa9bf18340ed2f1e9e7aef56cba332eb85d",
+                        "sha1": "3ef79a66de1c92220be6c76eefbf9a3d6e2bcc6c"
+                    },
+                    "required_dependencies": [],
+                    "size": 480349,
+                    "date_published": "2025-03-11T15:33:55.262448Z"
                 }
             ]
         },
@@ -650,6 +1178,69 @@
                     "required_dependencies": [],
                     "size": 123034,
                     "date_published": "2023-10-22T13:40:26.306516Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ujJKhAniSGKmsdNG",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "firstaid",
+                "curseforge": "first-aid"
+            },
+            "name": {
+                "modrinth": "FirstAid",
+                "curseforge": "First Aid"
+            },
+            "id": {
+                "modrinth": "eTiYU57B",
+                "curseforge": "276837"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "firstaid-1.20.1-1.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/eTiYU57B/versions/JzYydXeE/firstaid-1.20.1-1.1.jar",
+                    "id": "JzYydXeE",
+                    "parent_id": "eTiYU57B",
+                    "hashes": {
+                        "sha512": "614e6f36bf1ef441446901710ed6512cb0d3878857d3b5a3bf707e50a26f53505af7330df7a4aa7b4d6efece80ae3cb34fbad549ed28986a755389bdef0538a9",
+                        "sha1": "afebe3773bd8b3f902ef54c3c98864bfb0d1e00e"
+                    },
+                    "required_dependencies": [],
+                    "size": 450159,
+                    "date_published": "2024-07-14T13:50:16.280041Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "firstaid-1.20.1-1.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5531/834/firstaid-1.20.1-1.1.jar",
+                    "id": "5531834",
+                    "parent_id": "276837",
+                    "hashes": {
+                        "sha1": "afebe3773bd8b3f902ef54c3c98864bfb0d1e00e",
+                        "md5": "bd7a29c1c684cf2fe3657731287c5f87"
+                    },
+                    "required_dependencies": [],
+                    "size": 450159,
+                    "date_published": "2024-07-14T13:51:27.363Z"
                 }
             ]
         },
@@ -787,6 +1378,137 @@
             ]
         },
         {
+            "pakku_id": "f54aMmMU1PSQKGL5",
+            "pakku_links": [
+                "t7zU7jnRnZJzlanM"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "itemphysic",
+                "modrinth": "itemphysic"
+            },
+            "name": {
+                "curseforge": "ItemPhysic Full",
+                "modrinth": "ItemPhysic"
+            },
+            "id": {
+                "curseforge": "258587",
+                "modrinth": "aT8BzaOj"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "ItemPhysic_FORGE_v1.8.8_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6862/477/ItemPhysic_FORGE_v1.8.8_mc1.20.1.jar",
+                    "id": "6862477",
+                    "parent_id": "258587",
+                    "hashes": {
+                        "sha1": "597d2b7fe5a8b579f6105d467c3346b932889b1f",
+                        "md5": "3d6b14275484d5c6aa47640721e7c853"
+                    },
+                    "required_dependencies": [
+                        "257814"
+                    ],
+                    "size": 54876,
+                    "date_published": "2025-08-08T08:18:17.310Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "ItemPhysic_FORGE_v1.8.8_mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/aT8BzaOj/versions/7bBos8We/ItemPhysic_FORGE_v1.8.8_mc1.20.1.jar",
+                    "id": "7bBos8We",
+                    "parent_id": "aT8BzaOj",
+                    "hashes": {
+                        "sha512": "ad6e9567c65e4c96438f05aefe64604475cdb4a88440bb9927dce14f573d7c803c540ea888fe5d4632a9f1c083a67adacc7f559f3ce834be558431417c84f06c",
+                        "sha1": "597d2b7fe5a8b579f6105d467c3346b932889b1f"
+                    },
+                    "required_dependencies": [
+                        "OsZiaDHq"
+                    ],
+                    "size": 54876,
+                    "date_published": "2025-08-08T08:18:15.265647Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "CNNpF7mKjzOuhLLU",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "jei",
+                "modrinth": "jei"
+            },
+            "name": {
+                "curseforge": "Just Enough Items (JEI)",
+                "modrinth": "Just Enough Items"
+            },
+            "id": {
+                "curseforge": "238222",
+                "modrinth": "u6dRKJwZ"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "jei-1.20.1-forge-15.20.0.112.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6600/311/jei-1.20.1-forge-15.20.0.112.jar",
+                    "id": "6600311",
+                    "parent_id": "238222",
+                    "hashes": {
+                        "sha1": "f12b3781af6337794ae6e010420a97585360ea2f",
+                        "md5": "c899d5b549ace1e9fa46700c778c3809"
+                    },
+                    "required_dependencies": [],
+                    "size": 1385600,
+                    "date_published": "2025-05-31T05:20:27.750Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "jei-1.20.1-forge-15.20.0.112.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/4r3Kp7U7/jei-1.20.1-forge-15.20.0.112.jar",
+                    "id": "4r3Kp7U7",
+                    "parent_id": "u6dRKJwZ",
+                    "hashes": {
+                        "sha512": "12e3d1ff7cc7db7bb8fef6fe1fbc5136ccd80b5094f47d6cd08119368aec72a967d372caa8d786a4f6782c8ee70a109628f0942bb62736352cf4121d21e1b36b",
+                        "sha1": "f12b3781af6337794ae6e010420a97585360ea2f"
+                    },
+                    "required_dependencies": [],
+                    "size": 1385600,
+                    "date_published": "2025-05-31T05:20:38.779012Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "qv35mh7aj4wwf7mD",
             "type": "MOD",
             "side": "BOTH",
@@ -844,6 +1566,42 @@
                     "required_dependencies": [],
                     "size": 880557,
                     "date_published": "2025-08-01T23:00:08.205986Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "76bqiBdvynhjxDbq",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "multi-mine"
+            },
+            "name": {
+                "curseforge": "Multi Mine"
+            },
+            "id": {
+                "curseforge": "227887"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "multimine-1.20.1.4.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/5389/52/multimine-1.20.1.4.jar",
+                    "id": "5389052",
+                    "parent_id": "227887",
+                    "hashes": {
+                        "sha1": "04e655c4c276d466c24a2f53bda3bd33ad1ba666",
+                        "md5": "3e7c7eba90998d49f7346628f63b47a1"
+                    },
+                    "required_dependencies": [],
+                    "size": 36602,
+                    "date_published": "2024-06-01T07:05:44.953Z"
                 }
             ]
         },
@@ -1295,6 +2053,67 @@
                     ],
                     "size": 47452509,
                     "date_published": "2025-08-01T12:29:28.442090Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "f0Ir0ARiDpfxCBQv",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "the-one-probe",
+                "modrinth": "the-one-probe"
+            },
+            "name": {
+                "curseforge": "The One Probe",
+                "modrinth": "The One Probe"
+            },
+            "id": {
+                "curseforge": "245211",
+                "modrinth": "Eyw0UxEx"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "theoneprobe-1.20.1-10.0.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/6106/996/theoneprobe-1.20.1-10.0.3.jar",
+                    "id": "6106996",
+                    "parent_id": "245211",
+                    "hashes": {
+                        "sha1": "160ead07479f9f5d678fff4c57fbf97d019c69a6",
+                        "md5": "1c119603034614bd2c9272dd21bdfae6"
+                    },
+                    "required_dependencies": [],
+                    "size": 331601,
+                    "date_published": "2025-01-20T16:24:07.633Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "theoneprobe-1.20.1-10.0.3.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/Eyw0UxEx/versions/r7iv0zP9/theoneprobe-1.20.1-10.0.3.jar",
+                    "id": "r7iv0zP9",
+                    "parent_id": "Eyw0UxEx",
+                    "hashes": {
+                        "sha512": "eb2ac8566c3ae1de2714d369d1bcf5129666fed1ed31bd873194553c549b3614f59f249b0ec0b9723de43c799e86c5ebb5ca52bcb8b9bd1cd986ef35d597e263",
+                        "sha1": "b313190617941a8199ae3314c3d3164a64a0fe38"
+                    },
+                    "required_dependencies": [],
+                    "size": 331601,
+                    "date_published": "2025-01-20T16:24:21.536620Z"
                 }
             ]
         }
